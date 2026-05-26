@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Optional design tokens for our brand-y look */
+:root {
+  --color-brand: oklch(0.62 0.19 264);
+}
+
+@theme inline {
+  --color-brand: var(--color-brand);
+}
+
+html,
+body {
+  height: 100%;
+}
